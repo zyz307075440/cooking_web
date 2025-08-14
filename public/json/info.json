@@ -1,0 +1,96 @@
+{
+	"mobile": "400-678-8888",
+	"banners": [
+		"/imgs/info/banner.png"
+	],
+	"message": [
+		"2024年秋冬季，开始火热招生啦，专业技能+考取学历",
+		"担心学不会？立即来校免费试听体验课"
+	],
+	"floor1List": {
+		"text": "北方烹饪学校是一所致力于培养高端烹饪人才的国际化专业教育机构。以\"精英教育\"为核心办学理念，通过系统化的理论教学与实战化的技能训练，帮助学员实现从烹饪理论到专业技能的全面转化。<br /> 在人才培养方面，学校采用\"校企联合培养、多渠道输送\"的就业模式，并与多家餐饮企业建立深度合作关系，为学员搭建起通往国际餐饮舞台的桥梁。",
+		"imgs": [
+			"/imgs/info/1/1.png",
+			"/imgs/info/1/2.png",
+			"/imgs/info/1/3.png"
+		]
+	},
+	"floor2List": [{
+			"title": "中餐主厨专业",
+			"img": "/imgs/info/2/s1.png",
+			"video": "https://static.beifang.net/bf/main/video/20221228_161525_93989.mp4"
+		},
+		{
+			"title": "西餐大厨专业",
+			"img": "/imgs/info/2/s2.png",
+			"video": "https://static.beifang.net/bf/main/video/20221228_161743_87259.mp4"
+		},
+		{
+			"title": "食品雕刻",
+			"img": "/imgs/info/2/s3.png",
+			"video": "https://static.beifang.net/bf/main/video/20230217_155012_214190.mp4"
+		},
+		{
+			"title": "中式面点",
+			"img": "/imgs/info/2/s4.png",
+			"video": "https://static.beifang.net/bf/main/video/20250430_104203_937927.mp4"
+		},
+		{
+			"title": "西式糕点",
+			"img": "/imgs/info/2/s5.png",
+			"video": "https://static.beifang.net/bf/main/video/20221228_161826_473293.mp4"
+		},
+		{
+			"title": "花式调酒",
+			"img": "/imgs/info/2/s6.png",
+			"video": "https://static.beifang.net/bf/main/video/20250430_104239_964258.mp4"
+		}
+	],
+	"banner1": "/imgs/info/banner1.png",
+	"floor3List": [
+		{ "img": "/imgs/info/3/1.png", "text": "来校参观满意后再报名，由咨询老师带领学生与我校签订就业推荐合同。" },
+		{ "img": "/imgs/info/3/2.png", "text": "免试入学、老师手把手教学，阶段性考核技能。与企业联合培养，向社会输送精英人才。" },
+		{ "img": "/imgs/info/3/3.png", "text": "实习挣学费，毕业即就业，经验丰富老师以及成功创业的行业大佬为你创业护航。" }
+	],
+	"floor4List": [{
+			"img": "/imgs/info/4/image1.png",
+			"text": "香辣鳝丝"
+		},
+		{
+			"img": "/imgs/info/4/image2.png",
+			"text": "干煸四季豆"
+		},
+		{
+			"img": "/imgs/info/4/image3.png",
+			"text": "糖醋排骨"
+		},
+		{
+			"img": "/imgs/info/4/image4.png",
+			"text": "川味沸腾虾"
+		},
+		{
+			"img": "/imgs/info/4/slide1.png",
+			"text": "黑森林蛋糕"
+		},
+		{
+			"img": "/imgs/info/4/slide2.png",
+			"text": "黄桃面包"
+		},
+		{
+			"img": "/imgs/info/4/xican3.png",
+			"text": "香煎鸡胸肉"
+		},
+		{
+			"img": "/imgs/info/4/xican4.png",
+			"text": "黑椒牛肉炒饭"
+		}
+	],
+	"floor4List": [
+		{ "img": "/imgs/info/5/p1.png", "title": "品牌优势", "desc": ["• 30年只做职业教育一件事", "• 技能+学历，就业双保险"] },
+		{ "img": "/imgs/info/5/p2.png", "title": "报名优势", "desc": ["• 提前择校，免试入学", "• 助学补贴，来校参观，报销路费"] },
+		{ "img": "/imgs/info/5/p3.png", "title": "专业幼师", "desc": ["• 接轨市场，专业技能更实用", "• 理实一体化实战教学"] },
+		{ "img": "/imgs/info/5/p4.png", "title": "教学优势", "desc": ["• 十变教学新理论+实操教学", "• 真车拆卸，老师手把手教学"] },
+		{ "img": "/imgs/info/5/p5.png", "title": "设备优势", "desc": ["• 海量设备，同供上千学员使用", "• 中餐烹调/面点、西点西餐实训"] },
+		{ "img": "/imgs/info/5/p6.png", "title": "就业优势", "desc": ["• 创业邦OTO全程支持", "• 校友会遍布全国 助力就业"] }
+	]
+}

@@ -1,0 +1,247 @@
+{
+	"mobile": "400-678-8888",
+	"banners": [
+		"/imgs/home/swiper1.png",
+		"/imgs/home/swiper2.png",
+		"/imgs/home/swiper3.png"
+	],
+	"message": [
+		"2024年秋冬季，开始火热招生啦，专业技能+考取学历",
+		"担心学不会？立即来校免费试听体验课"
+	],
+	"floor1List": [{
+			"title": "中餐主厨专业",
+			"img": "/imgs/home/1/r1.png",
+			"video": "https://static.beifang.net/bf/main/video/20221228_161525_93989.mp4"
+		},
+		{
+			"title": "西餐大厨专业",
+			"img": "/imgs/home/1/r2.png",
+			"video": "https://static.beifang.net/bf/main/video/20221228_161743_87259.mp4"
+		},
+		{
+			"title": "西点专业",
+			"img": "/imgs/home/1/r3.png",
+			"video": "https://static.beifang.net/bf/main/video/20221228_161826_473293.mp4"
+		},
+		{
+			"title": "川湘大厨专业",
+			"img": "/imgs/home/1/r4.png",
+			"video": "https://static.beifang.net/bf/main/video/20221228_161654_949366.mp4"
+		},
+		{
+			"title": "烹饪研修创业班",
+			"img": "/imgs/home/1/r5.png",
+			"video": "https://static.beifang.net/bf/main/video/20230320_142219_983626.mp4"
+		},
+		{
+			"title": "职教升学班",
+			"img": "/imgs/home/1/r6.png",
+			"video": ""
+		}
+	],
+	"floor2List": [{
+			"title": "职教升学",
+			"desc": "注册学籍<br />参加对口升学",
+			"img": "/imgs/home/2/1.png"
+		},
+		{
+			"title": "校企培养",
+			"desc": "联合培养<br />定向品质就业",
+			"img": "/imgs/home/2/2.png"
+		},
+		{
+			"title": "初高中生",
+			"desc": "实习证学费<br />毕业即就业",
+			"img": "/imgs/home/2/3.png"
+		},
+		{
+			"title": "女生专区",
+			"desc": "免试入学<br />技能+学历",
+			"img": "/imgs/home/2/4.png"
+		},
+		{
+			"title": "技能进阶",
+			"desc": "高新技能<br />实战实训",
+			"img": "/imgs/home/2/5.png"
+		},
+		{
+			"title": "创业项目",
+			"desc": "快速入门<br />开店帮扶",
+			"img": "/imgs/home/2/6.png"
+		}
+	],
+	"floor3List": [{
+			"title": "食品雕刻专业",
+			"img": "/imgs/home/3/s1-1.png",
+			"video": "https://static.beifang.net/bf/main/video/20230217_155012_214190.mp4"
+		},
+		{
+			"title": "中式面点专业",
+			"img": "/imgs/home/3/s1-2.png",
+			"video": "https://static.beifang.net/bf/main/video/20250430_104203_937927.mp4"
+		},
+		{
+			"title": "西式糕点专业",
+			"img": "/imgs/home/3/s1-3.png",
+			"video": "https://static.beifang.net/bf/main/video/20221228_161826_473293.mp4"
+		},
+		{
+			"title": "花式调酒专业",
+			"img": "/imgs/home/3/s1-4.png",
+			"video": "https://static.beifang.net/bf/main/video/20250430_104239_964258.mp4"
+		}
+	],
+	"floor4List": [{
+			"title": "小课堂之参黄养生汤",
+			"img": "/imgs/home/4/1.png",
+			"video": "https://static.beifang.net/bf/main/video/20221228_162115_534226.mp4"
+		},
+		{
+			"title": "小课堂之抻龙须面",
+			"img": "/imgs/home/4/2.png",
+			"video": "https://static.beifang.net/bf/main/video/20221228_162303_671261.mp4"
+		},
+		{
+			"title": "小课堂之浓汤熬制",
+			"img": "/imgs/home/4/3.png",
+			"video": "https://static.beifang.net/bf/main/video/20221228_162148_519631.mp4"
+		},
+		{
+			"title": "小课堂之鲍鱼四宝",
+			"img": "/imgs/home/4/4.png",
+			"video": "https://static.beifang.net/bf/main/video/20250430_111548_961009.mp4"
+		},
+		{
+			"title": "小课堂之真菌金瓜盅",
+			"img": "/imgs/home/4/5.png",
+			"video": "https://static.beifang.net/bf/main/video/20250430_110713_898424.mp4"
+		}
+	],
+	"floor5Tabs": [
+		{ "key": "zhongcan", "text": "中餐作品" },
+		{ "key": "xidian", "text": "西点作品" },
+		{ "key": "xican", "text": "西餐作品" }
+	],
+	"floor5List": {
+		"zhongcan": [{
+				"img": "/imgs/home/5/zhongcan/1.png"
+			},
+			{
+				"img": "/imgs/home/5/zhongcan/2.png"
+			},
+			{
+				"img": "/imgs/home/5/zhongcan/3.png"
+			},
+			{
+				"img": "/imgs/home/5/zhongcan/4.png"
+			}
+		],
+		"xidian": [{
+				"img": "/imgs/home/5/xidian/1.png"
+			},
+			{
+				"img": "/imgs/home/5/xidian/2.png"
+			},
+			{
+				"img": "/imgs/home/5/xidian/3.png"
+			},
+			{
+				"img": "/imgs/home/5/xidian/4.png"
+			}
+		],
+		"xican": [{
+				"img": "/imgs/home/5/xican/1.png"
+			},
+			{
+				"img": "/imgs/home/5/xican/2.png"
+			},
+			{
+				"img": "/imgs/home/5/xican/3.png"
+			},
+			{
+				"img": "/imgs/home/5/xican/4.png"
+			}
+		]
+	},
+	"floor6List": {
+		"img": "/imgs/home/6/banner_video.png",
+		"video": "https://static.beifang.net/bf/main/video/20250430_110713_898424.mp4"
+	},
+	"floor7List": {
+		"imgs": {
+			"img": "/imgs/home/7/z1.png"
+		},
+		"imgs1": [{
+				"img": "/imgs/home/7/z2.png"
+			},
+			{
+				"img": "/imgs/home/7/z3.png"
+			},
+			{
+				"img": "/imgs/home/7/z4.png"
+			}
+		],
+		"swiper": [{
+				"img": "/imgs/home/7/swiper/1.png"
+			},
+			{
+				"img": "/imgs/home/7/swiper/2.png"
+			},
+			{
+				"img": "/imgs/home/7/swiper/3.png"
+			},
+			{
+				"img": "/imgs/home/7/swiper/4.png"
+			},
+			{
+				"img": "/imgs/home/7/swiper/5.png"
+			},
+			{
+				"img": "/imgs/home/7/swiper/6.png"
+			},
+			{
+				"img": "/imgs/home/7/swiper/7.png"
+			},
+			{
+				"img": "/imgs/home/7/swiper/8.png"
+			}
+		]
+	},
+	"floor8List": [{
+			"title": "30年只做职业教育一件事",
+			"img": "/imgs/home/8/1.png"
+		},
+		{
+			"title": "岗前强化 模拟面试",
+			"img": "/imgs/home/8/2.png"
+		},
+		{
+			"title": "企业游学  职业规划  ",
+			"img": "/imgs/home/8/3.png"
+		},
+		{
+			"title": "百所院校  校友遍布全国",
+			"img": "/imgs/home/8/4.png"
+		},
+		{
+			"title": "专场招聘  全国就业",
+			"img": "/imgs/home/8/5.png"
+		},
+		{
+			"title": "就业体系完善 跟踪回访",
+			"img": "/imgs/home/8/6.png"
+		}
+	],
+	"floor9List": [{
+			"img": "/imgs/home/9/1.png",
+			"title": "● 匠心雕琢果蔬艺术 技能考核见证成长",
+			"content": "果蔬雕刻是装饰菜肴、美化菜肴、提升菜肴品质,烘托归会气氛的一种实用技术，要求在短时间内完成，表现了作者对美好生活的向往,对宴会主......."
+		},
+		{
+			"img": "/imgs/home/9/2.png",
+			"title": "● 匠心雕琢果蔬艺术 技能考核见证成长",
+			"content": "果蔬雕刻是装饰菜肴、美化菜肴、提升菜肴品质,烘托归会气氛的一种实用技术，要求在短时间内完成，表现了作者对美好生活的向往,对宴会主......."
+		}
+	]
+}
